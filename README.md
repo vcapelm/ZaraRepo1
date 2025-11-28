@@ -1,1 +1,1 @@
-# ZaraRepo
+Projecte Zara
